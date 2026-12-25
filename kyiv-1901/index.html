@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191c1c">
+<title>Контрактовий ярмарок · Київ, 1901</title>
+<meta name="description" content="Оживлена світлина Контрактового ярмарку на Подолі. Порівняйте оригінал, кольорову реконструкцію й анімацію зі звуком.">
+<meta property="og:image" content="https://diodoroff.github.io/experiments/kyiv-1901/original.jpg">
+<link rel="stylesheet" href="../viewer.css">
+</head>
+<body>
+<main>
+  <figure id="stage" style="aspect-ratio:3902/2507" aria-label="Сани, коні та покупці на засніженій Контрактовій площі">
+    <video id="film" hidden playsinline preload="none" poster="color.png" src="fair.mp4" aria-label="Кольорова анімація історичної світлини зі звуком"></video>
+    <img id="colorPhoto" hidden src="color.png" alt="Кольорова реконструкція Контрактового ярмарку">
+    <img id="photo" src="original.jpg" alt="Чорно-біла світлина Контрактового ярмарку з архіву PastVu">
+  </figure>
+  <article>
+    <header>
+      <svg viewBox="0 0 80 43" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M2 39h76M6 35h68M9 31h62M5 16h70L40 4Zm5 3h60M13 19v12m4-12v12m10-12v12m4-12v12m18-12v12m4-12v12m10-12v12m4-12v12M40 4V0"/>
+      </svg>
+      Київ · 1901
+    </header>
+    <h1>Контрактовий ярмарок</h1>
+    <p>Поки візники чекають на пасажирів, від сходів Контрактового будинку вздовж дерев’яних яток тягнеться черга.</p>
+    <nav aria-label="Вигляд світлини">
+      <button id="original" aria-pressed="true">Оригінал</button>
+      <button id="color" aria-pressed="false">Кольорове</button>
+      <button id="animation" aria-pressed="false">Анімація</button>
+    </nav>
+    <div class="tools">
+      <button id="play" hidden>
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path id="playIcon" d="M3 1l11 7L3 15Z"/>
+          <path id="pauseIcon" d="M3 2h3v12H3zm7 0h3v12h-3z"/>
+        </svg>
+        <span>Відтворити</span>
+      </button>
+      <button id="sound" hidden>Вимкнути звук</button>
+      <a href="fair.mp4" download="kyiv-1901.mp4" id="save">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>
+        MP4
+      </a>
+      <button id="expand" aria-label="На весь екран" title="На весь екран">
+        <svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M7 2H2v5m9-5h5v5M2 11v5h5m4 0h5v-5"/></svg>
+      </button>
+    </div>
+    <h2>Що продавали в ятках?</h2>
+    <p>Придивіться до вивіски ліворуч від стовпа. На ній можна розібрати прізвище Нечаєва. На Контрактах славилися його медяники.</p>
+    <p>Історик Федір Ернст згадував, як на майдані парували гарячі вафлі, а перед крамницями виставляли рибу завдовжки в цілий сажень.</p>
+    <footer>
+      <a href="https://pastvu.com/p/469220">PastVu №469220 ↗</a> · HOLKIDOR
+      <br><a href="https://uma.lvivcenter.org/uk/photos/5129">Фото Маркова та спогади Ернста ↗</a>
+      <br>Кольори, рух і звук змодельовано за допомогою ШІ. Справжні кольори прапора невідомі. Дрібні написи можуть відрізнятися від оригіналу.
+      <br><a href="../kyiv-1910/">Ланцюговий міст, 1910–1912 ↗</a>
+    </footer>
+  </article>
+</main>
+<script src="../viewer.js"></script>
+</body>
+</html>
