@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191c1c">
+<meta name="robots" content="noindex, noimageindex, nofollow">
+<title>Генічеськ · Азовське море · Середина 90-х</title>
+<link rel="stylesheet" href="../viewer.css">
+<style>
+  figure { aspect-ratio:1492/1056 }
+  @media (max-width:900px) and (orientation:portrait), (max-width:760px) {
+    article { display:flex; flex-direction:column }
+    header, h1, nav, .tools { order:-1 }
+  }
+</style>
+</head>
+<body>
+<main>
+  <figure id="stage" aria-label="Човен на Азовському морі">
+    <video id="film" hidden playsinline loop preload="none" src="boat.mp4" aria-label="Анімація зі звуком. Човен погойдується на хвилях. З корми стікає вода. Відео повторюється."></video>
+    <img id="colorPhoto" hidden loading="lazy" src="color.webp" alt="Кольорова реконструкція. Світловолосий хлопчик у смугастих плавках сидить на носі біло-синього човна.">
+    <img id="photo" src="original.webp" srcset="original.webp 1492w, original-large.webp 2984w" sizes="min(100vw, 1200px)" alt="Чорно-біле сімейне фото. Хлопчик сидить спиною до фотографа на носі човна й дивиться на море. Під кормою видно краплі води.">
+  </figure>
+  <article>
+    <header>
+      <svg viewBox="0 0 80 43" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true">
+        <path d="M13 12h14l4-7h18l4 7h14v26H13ZM18 12V8h7v4M13 18h17m20 0h17M56 23h6M35 9h10"/>
+        <circle cx="40" cy="24" r="12"/><circle cx="40" cy="24" r="8"/>
+        <path d="M35 24a5 5 0 0 1 5-5"/>
+      </svg>
+      Середина 90-х
+    </header>
+    <h1>Генічеськ</h1>
+    <p>Азовське море</p>
+    <nav aria-label="Вигляд світлини">
+      <button id="original" aria-pressed="true">Оригінал</button>
+      <button id="color" aria-pressed="false">Кольорове</button>
+      <button id="animation" aria-pressed="false">Анімація</button>
+    </nav>
+    <div class="tools">
+      <button id="play" hidden>
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path id="playIcon" d="M3 1l11 7L3 15Z"/>
+          <path id="pauseIcon" d="M3 2h3v12H3zm7 0h3v12h-3z"/>
+        </svg>
+        <span>Відтворити</span>
+      </button>
+      <button id="sound" hidden>Вимкнути звук</button>
+      <a href="boat.mp4" download="henichesk.mp4" id="save">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>
+        MP4
+      </a>
+      <button id="expand" aria-label="На весь екран" title="На весь екран">
+        <svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M7 2H2v5m9-5h5v5M2 11v5h5m4 0h5v-5"/></svg>
+      </button>
+    </div>
+    <footer>Сімейний архів. Оригінал — скан відбитка. Колір, рух і звук відтворено за допомогою ШІ.</footer>
+  </article>
+</main>
+<script src="../viewer.js?v=2"></script>
+</body>
+</html>
