@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191c1c">
+<title>Ланцюговий міст · Київ, 1910–1912</title>
+<meta name="description" content="Оживлена світлина Миколаївського ланцюгового мосту. Порівняйте оригінал і кольорову анімацію.">
+<meta property="og:image" content="https://diodoroff.github.io/experiments/kyiv-1910/color.png">
+<style>
+* { box-sizing:border-box }
+body {
+  margin:0; background:#191c1c; color:#f3efe4; font:16px/1.55 system-ui,sans-serif;
+  min-height:100svh; display:grid; place-items:center; color-scheme:dark;
+}
+main {
+  width:min(92vw, 1760px, calc(111vh + 415px));
+  margin:5vh auto; display:grid; align-items:center; gap:clamp(30px,4vw,84px);
+  grid-template-columns:minmax(0,1fr) clamp(290px,23vw,380px);
+}
+figure { margin:0; position:relative; aspect-ratio:2080/1596; background:#111; box-shadow:0 14px 50px #0005 }
+video,figure img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain }
+figure:fullscreen { background:#080909 }
+header { color:#e4c297; display:flex; gap:1em; align-items:center; font-size:13px; font-weight:600; letter-spacing:.16em; text-transform:uppercase }
+header svg { width:65px; height:40px }
+h1 { font:normal clamp(46px,4.4vw,78px)/1.01 Georgia,serif; letter-spacing:-.04em; margin:.39em 0 .45em }
+p { color:#c6c7bf; margin:0 0 1.5em; max-width:39ch; text-wrap:pretty }
+button,a { color:inherit; font:inherit; cursor:pointer; touch-action:manipulation }
+button { background:none; border:0; padding:0; min-height:44px }
+button:focus-visible,a:focus-visible { outline:2px solid #e4c297; outline-offset:3px }
+nav { border-radius:7px; padding:4px; background:#101313; display:flex }
+nav button { flex:1; font-size:15px; border-radius:4px; color:#c9cac3 }
+nav button[aria-pressed=true] { background:#e8caa2; color:#201e1c; font-weight:600 }
+footer { color:#aeb1ae; font-size:14px; border-top:1px solid #ffffff24; padding-top:1.2em; margin-top:1.6em }
+a { text-underline-offset:4px }
+a:hover,button:hover { color:#fff }
+.tools { display:flex; gap:1.25em; margin-top:12px; font-size:14px }
+.tools button,.tools a { align-items:center; display:flex; gap:8px; text-decoration:none }
+[hidden] { display:none!important }
+.tools svg { width:17px; height:17px }
+#expand { margin-left:auto }
+#pauseIcon { display:none }
+.playing #pauseIcon { display:block }
+.playing #playIcon { display:none }
+@media(max-width:900px) and (orientation:portrait), (max-width:760px) {
+  main { grid-template-columns:1fr; width:min(100%,700px); margin:0 auto; gap:24px }
+  article { padding:0 6vw 28px }
+  header { font-size:12px }
+  header svg { width:51px; height:30px }
+  h1 { font-size:clamp(32px,8vw,52px); margin:.3em 0 }
+  p { max-width:none; margin-bottom:1em; font-size:15px }
+  footer { margin-top:1em }
+}
+</style>
+</head>
+<body>
+<main>
+  <figure id="stage" aria-label="Автомобіль і люди на мосту через Дніпро">
+    <video id="film" autoplay muted loop playsinline preload="auto" poster="color.png" src="bridge.mp4" aria-label="Кольорова анімація історичної світлини без звуку"></video>
+    <img id="photo" hidden src="original.png" alt="Чорно-біла світлина Миколаївського ланцюгового мосту з архіву PastVu">
+  </figure>
+  <article>
+    <header>
+      <svg viewBox="0 0 80 43" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M1 35h78M2 39h76M26 35V9h5V4h4v5h10V4h4v5h5v26M32 35V22a8 8 0 0 1 16 0v13M2 28Q14 27 26 12M78 28Q66 27 54 12M8 27v8m6-11v11m6-16v16m52-8v8m-6-11v11m-6-16v16"/>
+      </svg>
+      Київ · 1910–1912
+    </header>
+    <h1>Ланцюговий міст</h1>
+    <p>Дитина підводить погляд, жінка в капелюсі нахиляє голову. На мить Київ початку XX століття оживає.</p>
+    <nav aria-label="Вигляд світлини">
+      <button id="original" aria-pressed="false">Оригінал</button>
+      <button id="animation" aria-pressed="true">Анімація</button>
+    </nav>
+    <div class="tools">
+      <button id="play">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path id="playIcon" d="M3 1l11 7L3 15Z"/>
+          <path id="pauseIcon" d="M3 2h3v12H3zm7 0h3v12h-3z"/>
+        </svg>
+        <span>Відтворити</span>
+      </button>
+      <a href="bridge.mp4" download="kyiv-1910.mp4" id="save">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>
+        MP4
+      </a>
+      <button id="expand" aria-label="На весь екран" title="На весь екран">
+        <svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M7 2H2v5m9-5h5v5M2 11v5h5m4 0h5v-5"/></svg>
+      </button>
+    </div>
+    <footer>
+      <a href="https://pastvu.com/p/926177">PastVu №926177 ↗</a> · tv-tkz
+      <br>Кольори й обличчя реконструйовано за допомогою ШІ. Рухи людей і політ птахів додано для анімації.
+    </footer>
+  </article>
+</main>
+<script>
+const get = id => document.getElementById(id);
+const film = get('film'), stage = get('stage'), play = get('play');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduced) {
+  film.autoplay = false;
+  film.pause();
+}
+function syncPlayback() {
+  play.classList.toggle('playing', !film.paused);
+  play.querySelector('span').textContent = film.paused ? 'Відтворити' : 'Пауза';
+}
+film.onplay = film.onpause = syncPlayback;
+function resume() {
+  film.play().catch(syncPlayback);
+}
+play.onclick = () => film.paused ? resume() : film.pause();
+function showOriginal(original) {
+  get('photo').hidden = !original;
+  get('original').setAttribute('aria-pressed', original);
+  get('animation').setAttribute('aria-pressed', !original);
+  play.hidden = original;
+  get('expand').hidden = !document.fullscreenEnabled && (original || !film.webkitEnterFullscreen);
+  if (original) film.pause();
+  else if (!reduced) resume();
+}
+get('original').onclick = () => showOriginal(true);
+get('animation').onclick = () => showOriginal(false);
+get('expand').onclick = () => {
+  if (document.fullscreenEnabled) stage.requestFullscreen();
+  else film.webkitEnterFullscreen();
+};
+stage.onclick = () => {
+  if (document.fullscreenElement) document.exitFullscreen();
+  else if (!play.hidden) play.click();
+};
+showOriginal(false);
+syncPlayback();
+</script>
+</body>
+</html>
