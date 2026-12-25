@@ -8,7 +8,7 @@
 <title>Вступ у піонери · Київ, 1978</title>
 <link rel="stylesheet" href="../viewer.css">
 <style>
-  figure { aspect-ratio:16/23 }
+  figure { aspect-ratio:1428/2070 }
   @media (min-width:901px), (min-width:761px) and (orientation:landscape) {
     main { width:fit-content; max-width:92vw; grid-template-columns:minmax(0,62.6svh) clamp(310px,28vw,390px) }
   }
@@ -23,9 +23,9 @@
 <body>
 <main>
   <figure id="stage" aria-label="Дівчинка на бульварі Тараса Шевченка">
-    <video id="film" hidden playsinline preload="none" poster="color.png" src="portrait.mp4" aria-label="Анімація зі звуком. Дівчинка поправляє краватку й дивиться на фотографа."></video>
-    <img id="colorPhoto" hidden src="color.png" alt="Кольорова реконструкція. Дівчинка в білій пілотці й червоній краватці на тлі тополь.">
-    <img id="photo" src="original.png" alt="Чорно-біле сімейне фото. Дівчинка стоїть перед сходами до пам’ятника Леніну в Києві.">
+    <video id="film" hidden playsinline preload="none" src="portrait.mp4?v=2" aria-label="Анімація зі звуком. Дівчинка поправляє краватку й дивиться на фотографа."></video>
+    <img id="colorPhoto" hidden loading="lazy" src="color.webp" srcset="color.webp 1428w, color-large.webp 2856w" sizes="min(100vw, 69vh)" alt="Кольорова реконструкція. Дівчинка в білій пілотці й червоній краватці на тлі тополь.">
+    <img id="photo" src="original.webp" srcset="original.webp 1428w, original-large.webp 2856w" sizes="min(100vw, 69vh)" alt="Чорно-біле сімейне фото. Дівчинка стоїть перед сходами до пам’ятника Леніну в Києві.">
   </figure>
   <article>
     <header>
@@ -52,7 +52,7 @@
         <span>Відтворити</span>
       </button>
       <button id="sound" hidden>Вимкнути звук</button>
-      <a href="portrait.mp4" download="kyiv-1978.mp4" id="save">
+      <a href="portrait.mp4?v=2" download="kyiv-1978.mp4" id="save">
         <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>
         MP4
       </a>
@@ -64,10 +64,10 @@
     <p>Уже кінець квітня, а високі тополі ще без листя. Придивіться до пасма волосся біля скроні. Вітер відніс його праворуч, у той самий бік, що й кінці краватки.</p>
     <footer>
       Сімейний архів. Дату й нагоду вказано на звороті світлини.
-      <br>Кольори, рух і звук відтворено за допомогою ШІ. Міміка й жести — художнє припущення.
+      <br>Чорно-біле фото поєднує два скани одного відбитка. У кольоровій версії деталі обличчя й кольори відтворено за допомогою ШІ. Рух і звук в анімації уявні.
     </footer>
   </article>
 </main>
-<script src="../viewer.js"></script>
+<script src="../viewer.js?v=2"></script>
 </body>
 </html>

@@ -24,7 +24,10 @@ function showView(mode) {
   if (!animated) {
     film.pause();
     if (film.currentTime) film.currentTime = 0;
-  } else if (!reduced.matches) resume();
+  } else {
+    if (!film.poster) film.poster = views.color.currentSrc || views.color.src;
+    if (!reduced.matches) resume();
+  }
 }
 
 for (const id of Object.keys(views)) get(id).onclick = () => showView(id);

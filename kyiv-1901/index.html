@@ -6,15 +6,15 @@
 <meta name="theme-color" content="#191c1c">
 <title>Контрактовий ярмарок · Київ, 1901</title>
 <meta name="description" content="Оживлена світлина Контрактового ярмарку на Подолі. Порівняйте оригінал, кольорову реконструкцію й анімацію зі звуком.">
-<meta property="og:image" content="https://diodoroff.github.io/experiments/kyiv-1901/original.jpg">
+<meta property="og:image" content="https://diodoroff.github.io/experiments/kyiv-1901/preview.jpg">
 <link rel="stylesheet" href="../viewer.css">
 </head>
 <body>
 <main>
   <figure id="stage" style="aspect-ratio:3902/2507" aria-label="Сани, коні та покупці на засніженій Контрактовій площі">
-    <video id="film" hidden playsinline preload="none" poster="color.png" src="fair.mp4" aria-label="Кольорова анімація історичної світлини зі звуком"></video>
-    <img id="colorPhoto" hidden src="color.png" alt="Кольорова реконструкція Контрактового ярмарку">
-    <img id="photo" src="original.jpg" alt="Чорно-біла світлина Контрактового ярмарку з архіву PastVu">
+    <video id="film" hidden playsinline preload="none" src="fair.mp4?v=2" aria-label="Кольорова анімація історичної світлини зі звуком"></video>
+    <img id="colorPhoto" hidden loading="lazy" src="color.webp" alt="Кольорова реконструкція Контрактового ярмарку">
+    <img id="photo" src="original.webp" srcset="preview.jpg 1200w, original.webp 2100w, original.jpg 3902w" sizes="(max-width: 900px) 100vw, 68vw" alt="Чорно-біла світлина Контрактового ярмарку з архіву PastVu">
   </figure>
   <article>
     <header>
@@ -39,7 +39,7 @@
         <span>Відтворити</span>
       </button>
       <button id="sound" hidden>Вимкнути звук</button>
-      <a href="fair.mp4" download="kyiv-1901.mp4" id="save">
+      <a href="fair.mp4?v=2" download="kyiv-1901.mp4" id="save">
         <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>
         MP4
       </a>
@@ -69,6 +69,6 @@
     </footer>
   </article>
 </main>
-<script src="../viewer.js"></script>
+<script src="../viewer.js?v=2"></script>
 </body>
 </html>

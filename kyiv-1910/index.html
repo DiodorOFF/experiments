@@ -6,15 +6,15 @@
 <meta name="theme-color" content="#191c1c">
 <title>Ланцюговий міст · Київ, 1910–1912</title>
 <meta name="description" content="Оживлена світлина Миколаївського ланцюгового мосту. Порівняйте оригінал, кольорову реконструкцію й анімацію зі звуком.">
-<meta property="og:image" content="https://diodoroff.github.io/experiments/kyiv-1910/original.png">
+<meta property="og:image" content="https://diodoroff.github.io/experiments/kyiv-1910/preview.jpg">
 <link rel="stylesheet" href="../viewer.css">
 </head>
 <body>
 <main>
   <figure id="stage" style="aspect-ratio:2080/1596" aria-label="Автомобіль і люди на мосту через Дніпро">
-    <video id="film" hidden playsinline preload="none" poster="color.png" src="bridge.mp4" aria-label="Кольорова анімація історичної світлини зі звуком"></video>
-    <img id="colorPhoto" hidden src="color.png" alt="Кольорова реконструкція світлини Ланцюгового мосту">
-    <img id="photo" src="original.png" alt="Чорно-біла світлина Миколаївського ланцюгового мосту з архіву PastVu">
+    <video id="film" hidden playsinline preload="none" src="bridge.mp4?v=2" aria-label="Кольорова анімація історичної світлини зі звуком"></video>
+    <img id="colorPhoto" hidden loading="lazy" src="color.webp" alt="Кольорова реконструкція світлини Ланцюгового мосту">
+    <img id="photo" src="original.webp" alt="Чорно-біла світлина Миколаївського ланцюгового мосту з архіву PastVu">
   </figure>
   <article>
     <header>
@@ -39,7 +39,7 @@
         <span>Відтворити</span>
       </button>
       <button id="sound" hidden>Вимкнути звук</button>
-      <a href="bridge.mp4" download="kyiv-1910.mp4" id="save">
+      <a href="bridge.mp4?v=2" download="kyiv-1910.mp4" id="save">
         <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>
         MP4
       </a>
@@ -60,6 +60,6 @@
     </footer>
   </article>
 </main>
-<script src="../viewer.js"></script>
+<script src="../viewer.js?v=2"></script>
 </body>
 </html>
