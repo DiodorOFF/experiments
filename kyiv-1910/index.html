@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#191c1c">
 <title>Ланцюговий міст · Київ, 1910–1912</title>
 <meta name="description" content="Оживлена світлина Миколаївського ланцюгового мосту. Порівняйте оригінал і кольорову анімацію.">
-<meta property="og:image" content="https://diodoroff.github.io/experiments/kyiv-1910/color.png">
+<meta property="og:image" content="https://diodoroff.github.io/experiments/kyiv-1910/original.png">
 <style>
 * { box-sizing:border-box }
 body {
@@ -16,7 +16,7 @@ body {
 main {
   width:min(92vw, 1760px, calc(111vh + 415px));
   margin:5vh auto; display:grid; align-items:center; gap:clamp(30px,4vw,84px);
-  grid-template-columns:minmax(0,1fr) clamp(290px,23vw,380px);
+  grid-template-columns:minmax(0,1fr) clamp(290px,26vw,390px);
 }
 figure { margin:0; position:relative; aspect-ratio:2080/1596; background:#111; box-shadow:0 14px 50px #0005 }
 video,figure img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain }
@@ -24,7 +24,8 @@ figure:fullscreen { background:#080909 }
 header { color:#e4c297; display:flex; gap:1em; align-items:center; font-size:13px; font-weight:600; letter-spacing:.16em; text-transform:uppercase }
 header svg { width:65px; height:40px }
 h1 { font:normal clamp(46px,4.4vw,78px)/1.01 Georgia,serif; letter-spacing:-.04em; margin:.39em 0 .45em }
-p { color:#c6c7bf; margin:0 0 1.5em; max-width:39ch; text-wrap:pretty }
+h2 { font:normal 1.5rem Georgia,serif; margin:1em 0 .5em; color:#e4c297 }
+p { color:#c6c7bf; margin:0 0 .8em; max-width:39ch; text-wrap:pretty }
 button,a { color:inherit; font:inherit; cursor:pointer; touch-action:manipulation }
 button { background:none; border:0; padding:0; min-height:44px }
 button:focus-visible,a:focus-visible { outline:2px solid #e4c297; outline-offset:3px }
@@ -56,8 +57,8 @@ a:hover,button:hover { color:#fff }
 <body>
 <main>
   <figure id="stage" aria-label="Автомобіль і люди на мосту через Дніпро">
-    <video id="film" autoplay muted loop playsinline preload="auto" poster="color.png" src="bridge.mp4" aria-label="Кольорова анімація історичної світлини без звуку"></video>
-    <img id="photo" hidden src="original.png" alt="Чорно-біла світлина Миколаївського ланцюгового мосту з архіву PastVu">
+    <video id="film" hidden muted loop playsinline preload="none" poster="color.png" src="bridge.mp4" aria-label="Кольорова анімація історичної світлини без звуку"></video>
+    <img id="photo" src="original.png" alt="Чорно-біла світлина Миколаївського ланцюгового мосту з архіву PastVu">
   </figure>
   <article>
     <header>
@@ -67,13 +68,13 @@ a:hover,button:hover { color:#fff }
       Київ · 1910–1912
     </header>
     <h1>Ланцюговий міст</h1>
-    <p>Дитина підводить погляд, жінка в капелюсі нахиляє голову. На мить Київ початку XX століття оживає.</p>
+    <p>Фотограф дивиться крізь арки мосту в бік лівого берега Дніпра.</p>
     <nav aria-label="Вигляд світлини">
-      <button id="original" aria-pressed="false">Оригінал</button>
-      <button id="animation" aria-pressed="true">Анімація</button>
+      <button id="original" aria-pressed="true">Оригінал</button>
+      <button id="animation" aria-pressed="false">Анімація</button>
     </nav>
     <div class="tools">
-      <button id="play">
+      <button id="play" hidden>
         <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
           <path id="playIcon" d="M3 1l11 7L3 15Z"/>
           <path id="pauseIcon" d="M3 2h3v12H3zm7 0h3v12h-3z"/>
@@ -88,6 +89,9 @@ a:hover,button:hover { color:#fff }
         <svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M7 2H2v5m9-5h5v5M2 11v5h5m4 0h5v-5"/></svg>
       </button>
     </div>
+    <h2>Котра година на фото?</h2>
+    <p>Погляньте на тінь біля ніг дитини. Якщо вона сягає огорожі, то Сонце вже низько на заході.</p>
+    <p>За напрямком мосту й довжиною тіні виходить близько <strong>17:30</strong> за місцевим сонячним часом. Це міг бути квітень або кінець серпня. Край тіні розмитий, тому й оцінка приблизна.</p>
     <footer>
       <a href="https://pastvu.com/p/926177">PastVu №926177 ↗</a> · tv-tkz
       <br>Кольори й обличчя реконструйовано за допомогою ШІ. Рухи людей і політ птахів додано для анімації.
@@ -98,10 +102,6 @@ a:hover,button:hover { color:#fff }
 const get = id => document.getElementById(id);
 const film = get('film'), stage = get('stage'), play = get('play');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-if (reduced) {
-  film.autoplay = false;
-  film.pause();
-}
 function syncPlayback() {
   play.classList.toggle('playing', !film.paused);
   play.querySelector('span').textContent = film.paused ? 'Відтворити' : 'Пауза';
@@ -112,6 +112,7 @@ function resume() {
 }
 play.onclick = () => film.paused ? resume() : film.pause();
 function showOriginal(original) {
+  film.hidden = original;
   get('photo').hidden = !original;
   get('original').setAttribute('aria-pressed', original);
   get('animation').setAttribute('aria-pressed', !original);
@@ -130,7 +131,7 @@ stage.onclick = () => {
   if (document.fullscreenElement) document.exitFullscreen();
   else if (!play.hidden) play.click();
 };
-showOriginal(false);
+showOriginal(true);
 syncPlayback();
 </script>
 </body>
