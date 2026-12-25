@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191c1c">
+<meta name="robots" content="noindex, noimageindex, nofollow">
+<title>Вступ у піонери · Київ, 1978</title>
+<link rel="stylesheet" href="../viewer.css">
+<style>
+  figure { aspect-ratio:16/23 }
+  @media (min-width:901px), (min-width:761px) and (orientation:landscape) {
+    main { width:fit-content; max-width:92vw; grid-template-columns:minmax(0,62.6svh) clamp(310px,28vw,390px) }
+  }
+  @media (max-width:900px) and (orientation:portrait), (max-width:760px) {
+    figure { width:min(100%,45svh); justify-self:center }
+    article { display:flex; flex-direction:column }
+    header, h1, nav, .tools { order:-1 }
+    .tools { margin-bottom:1em }
+  }
+</style>
+</head>
+<body>
+<main>
+  <figure id="stage" aria-label="Дівчинка на бульварі Тараса Шевченка">
+    <video id="film" hidden playsinline preload="none" poster="color.png" src="portrait.mp4" aria-label="Анімація зі звуком. Дівчинка поправляє краватку й дивиться на фотографа."></video>
+    <img id="colorPhoto" hidden src="color.png" alt="Кольорова реконструкція. Дівчинка в білій пілотці й червоній краватці на тлі тополь.">
+    <img id="photo" src="original.png" alt="Чорно-біле сімейне фото. Дівчинка стоїть перед сходами до пам’ятника Леніну в Києві.">
+  </figure>
+  <article>
+    <header>
+      <svg viewBox="0 0 80 43" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true">
+        <path d="M13 12h14l4-7h18l4 7h14v26H13ZM18 12V8h7v4M13 18h17m20 0h17M56 23h6M35 9h10"/>
+        <circle cx="40" cy="24" r="12"/><circle cx="40" cy="24" r="8"/>
+        <path d="M35 24a5 5 0 0 1 5-5"/>
+      </svg>
+      Київ · 26 квітня 1978
+    </header>
+    <h1>Вступ у піонери</h1>
+    <p>На початку бульвару Тараса Шевченка, навпроти Бессарабського ринку, дівчинка позує біля тодішнього пам’ятника Леніну.</p>
+    <nav aria-label="Вигляд світлини">
+      <button id="original" aria-pressed="true">Оригінал</button>
+      <button id="color" aria-pressed="false">Кольорове</button>
+      <button id="animation" aria-pressed="false">Анімація</button>
+    </nav>
+    <div class="tools">
+      <button id="play" hidden>
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path id="playIcon" d="M3 1l11 7L3 15Z"/>
+          <path id="pauseIcon" d="M3 2h3v12H3zm7 0h3v12h-3z"/>
+        </svg>
+        <span>Відтворити</span>
+      </button>
+      <button id="sound" hidden>Вимкнути звук</button>
+      <a href="portrait.mp4" download="kyiv-1978.mp4" id="save">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>
+        MP4
+      </a>
+      <button id="expand" aria-label="На весь екран" title="На весь екран">
+        <svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M7 2H2v5m9-5h5v5M2 11v5h5m4 0h5v-5"/></svg>
+      </button>
+    </div>
+    <h2>Вітер на бульварі</h2>
+    <p>Уже кінець квітня, а високі тополі ще без листя. Придивіться до пасма волосся біля скроні. Вітер відніс його праворуч, у той самий бік, що й кінці краватки.</p>
+    <footer>
+      Сімейний архів. Дату й нагоду вказано на звороті світлини.
+      <br>Кольори, рух і звук відтворено за допомогою ШІ. Міміка й жести — художнє припущення.
+    </footer>
+  </article>
+</main>
+<script src="../viewer.js"></script>
+</body>
+</html>
