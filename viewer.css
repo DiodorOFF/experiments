@@ -43,3 +43,11 @@ a:hover,button:hover { color:#fff }
   p { max-width:none; margin-bottom:1em; font-size:15px }
   footer { margin-top:1em }
 }
+.other-photo {
+  display:grid; grid-template-columns:1fr auto; align-items:center; gap:3px 8px;
+  margin-top:10px; padding:12px 0; border-block:1px solid #ffffff24;
+  color:#e4c297; font:20px/1.2 Georgia,serif; text-decoration:none;
+}
+.other-photo span { color:#c6c7bf; font:13px/1.5 system-ui,sans-serif }
+.other-photo::after { content:"→"; grid-area:1/2/3; font-size:26px }
+.other-photo:hover { color:white }
