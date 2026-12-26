@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191c1c">
+<title>The Elder Scrolls II: Daggerfall · Підземелля</title>
+<link rel="stylesheet" href="../viewer.css">
+</head>
+<body>
+<main>
+  <figure id="stage" style="aspect-ratio:16/9" aria-label="Бій у підземеллі">
+    <video id="film" hidden playsinline preload="none" src="scene.mp4" aria-label="Бій від першої особи. Герой відступає кам’яним коридором і б’є ціпом по щитах двох скелетів. Відео зі звуком"></video>
+    <img id="colorPhoto" hidden src="memory.webp" alt="Як пам’ятаю. Двоє скелетів наступають по мокрих плитах. На передньому плані рука з бойовим ціпом">
+    <img id="photo" src="game.webp" alt="Кадр із Daggerfall. Два скелети з круглими рудими щитами в кам’яному коридорі. Праворуч шипаста куля на ланцюгу">
+  </figure>
+  <article>
+    <header><a href="https://store.steampowered.com/app/1812390/">PC · 20 вересня 1996</a></header>
+    <h1>The Elder Scrolls&nbsp;II: Daggerfall</h1>
+    <p><span class="place">Підземелля</span> · Перший скелет затуляє щитом мало не весь прохід. З-за його плеча визирає другий. Доводиться задкувати й згадувати, де за спиною був поворот.</p>
+    <nav aria-label="Вигляд сцени">
+      <button id="original" aria-pressed="true">Гра</button>
+      <button id="color" aria-pressed="false">Як пам’ятаю</button>
+      <button id="animation" aria-pressed="false">Відео</button>
+    </nav>
+    <div class="tools">
+      <button id="play" hidden>
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path id="playIcon" d="M3 1l11 7L3 15Z"/>
+          <path id="pauseIcon" d="M3 2h3v12H3zm7 0h3v12h-3z"/>
+        </svg>
+        <span>Відтворити</span>
+      </button>
+      <button id="sound" hidden>Вимкнути звук</button>
+      <a href="scene.mp4" download="daggerfall-skeletons.mp4" id="save">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>
+        MP4
+      </a>
+      <button id="expand" aria-label="На весь екран" title="На весь екран">
+        <svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M7 2H2v5m9-5h5v5M2 11v5h5m4 0h5v-5"/></svg>
+      </button>
+    </div>
+    <div class="other-games" role="navigation" aria-label="Інші ігри">
+      <a class="other-photo" href="../diablo/index.html"><span>1996 · Трістрам</span>Diablo</a>
+      <a class="other-photo" href="../hometown/index.html"><span>1998 · Hometown</span>NFS III: Hot Pursuit</a>
+      <a class="other-photo" href="../porsche/index.html"><span>2000 · Auvergne</span>NFS: Porsche Unleashed</a>
+      <a class="other-photo" href="../morrowind/index.html"><span>2002 · Сейда Нін</span>Morrowind</a>
+    </div>
+    <h2>Рух зап’ястка</h2>
+    <p>У Daggerfall для замаху треба було затиснути праву кнопку миші й повести мишею в бік удару. Від напрямку руху залежали і сила удару, і шанс влучити. У <a href="https://downloads.ctfassets.net/rporu91m20dc/64TCuMQANyymi2m88GoYQG/a7bf45a208dca3d23fef1fc8825b0c0e/manual_daggerfall_pc_en-us.pdf#page=45">посібнику до гри</a> для цього навіть була окрема таблиця.</p>
+    <details id="memory-hint">
+      <summary>Як працює пам’ять?</summary>
+      <p>Варто глянути на золоту кулю праворуч, і рука вже пам’ятає замах. А якого кольору були щити?</p>
+    </details>
+    <footer>
+      <a href="https://youtu.be/EhilnJWoojg?t=7090">Запис проходження Daggerfall</a> · Кадр обрізано до 16:9 без ігрового інтерфейсу.
+      <br>Версію «Як пам’ятаю», рух і звук створено за допомогою ШІ.
+    </footer>
+  </article>
+</main>
+<script src="../viewer.js"></script>
+</body>
+</html>
