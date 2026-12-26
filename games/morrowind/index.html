@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191c1c">
+<title>The Elder Scrolls III: Morrowind · Сейда Нін</title>
+<meta name="description" content="Сейда Нін під дощем. Порівняйте кадр із Morrowind 2002 року з фотореалістичною версією та анімацією зі звуком.">
+<link rel="stylesheet" href="../viewer.css">
+<style>
+  #music { margin-top:6px; color:#e4c297; font-size:14px }
+  #music iframe { border:0; display:block; width:100%; aspect-ratio:16/9; min-height:200px; margin:8px 0 }
+  #original, #animation { flex:1.35 }
+  @media (min-width:901px) {
+    main { width:min(92vw, 1760px, calc(120vh + clamp(290px,26vw,390px) + clamp(30px,4vw,84px))) }
+    figure { position:sticky; top:5vh; align-self:start }
+  }
+  @media (max-width:900px) and (orientation:portrait), (max-width:760px) {
+    article { display:flex; flex-direction:column }
+    header, h1, nav, .tools, #music { order:-1 }
+    .tools { margin-bottom:10px }
+    #music { margin:0 0 12px }
+  }
+</style>
+</head>
+<body>
+<main>
+  <figure id="stage" style="aspect-ratio:4/3" aria-label="Сейда Нін">
+    <video id="film" hidden playsinline loop preload="none" src="scene.mp4?v=5" aria-label="Дощ на пристані, мерехтіння ліхтаря й силт-страйдер у тумані. Анімація зі звуком повторюється кожні шість секунд."></video>
+    <img id="colorPhoto" hidden src="memory.webp" alt="Як пам’ятаю. Дерев’яні палі пристані, ліхтар на стіні та силт-страйдер у дощовій імлі">
+    <img id="photo" src="game.jpg" alt="Кадр із гри. Дерев’яні палі пристані, ліхтар на стіні та силт-страйдер у дощовій імлі">
+  </figure>
+  <article>
+    <header>
+      <svg viewBox="0 0 80 43" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 39h72M9 35h24m16 0h20M16 35l7-17 9-5m-3 22 2-15 7-5m7 0 8 7 4 13m-9-20 12 5 8 15M13 16Q17 4 33 4t23 12q-9-4-16 0T13 16Zm12-2q1-6 6-10m5 0q-2 6-1 12m5-11 5 9m10 1q3 9 7 3t11-4"/>
+      </svg>
+      PC · 1 травня 2002
+    </header>
+    <h1>The Elder Scrolls&nbsp;III: Morrowind</h1>
+    <p><span class="place">Сейда Нін</span> · Перші хвилини на Вварденфеллі. Світла від ліхтаря вистачає на кілька каменів біля дверей. За рогом, нарівні з дахами, з туману проступає спина велетенської істоти.</p>
+    <nav aria-label="Вигляд сцени">
+      <button id="original" aria-pressed="true">Оригінал</button>
+      <button id="color" aria-pressed="false">Як пам’ятаю</button>
+      <button id="animation" aria-pressed="false">Анімація</button>
+    </nav>
+    <div class="tools">
+      <button id="play" hidden>
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path id="playIcon" d="M3 1l11 7L3 15Z"/>
+          <path id="pauseIcon" d="M3 2h3v12H3zm7 0h3v12h-3z"/>
+        </svg>
+        <span>Відтворити</span>
+      </button>
+      <button id="sound" hidden>Вимкнути звук</button>
+      <a href="scene.mp4?v=5" download="morrowind.mp4" id="save">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>
+        MP4
+      </a>
+      <button id="expand" aria-label="На весь екран" title="На весь екран">
+        <svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M7 2H2v5m9-5h5v5M2 11v5h5m4 0h5v-5"/></svg>
+      </button>
+    </div>
+    <div id="music" hidden>
+      <a id="listen" href="https://www.youtube.com/watch?v=4fzyySYnJEs" target="_blank" rel="noopener">♫ Додати музику · Elusive One</a>
+      <div id="panel" hidden>
+        <div id="player"></div>
+        <a href="https://www.youtube.com/watch?v=4fzyySYnJEs" target="_blank" rel="noopener">Morrowind R&amp;R · Seyda Neen ↗</a>
+      </div>
+    </div>
+    <div class="other-games" role="navigation" aria-label="Інші ігри">
+      <a class="other-photo" href="../hometown/index.html"><span>1998 · Hometown</span>NFS III: Hot Pursuit</a>
+      <a class="other-photo" href="../porsche/index.html"><span>2000 · Auvergne</span>NFS: Porsche Unleashed</a>
+    </div>
+    <h2>До Балмори на силт-страйдері</h2>
+    <p>У панцирі <a href="https://en.uesp.net/wiki/Morrowind:Silt_Strider">силт-страйдера</a> видовбано пасажирське відділення. Там же їде й багаж. Біля пристані в Сейда Нін можна обрати один із чотирьох напрямків — Балмору, Вівек, Суран або Ґнісіс.</p>
+    <details>
+      <summary>Сейда Нін французькою</summary>
+      <p>Під час перекладу Morrowind французькою містечко змінило написання з <i>Seyda Neen</i> на <i>Sehda Nihn</i>. Цього вистачило, щоб у грі перестало працювати створення персонажа.</p>
+      <p>Як <a href="https://bethesda.net/en-US/news/making-morrowind-20th-anniversary">згадує програміст Bethesda Майк Ліпарі</a>, гра знаходила містечко за його назвою. У наступній частині серії, Oblivion, для цього вирішили використовувати числа.</p>
+    </details>
+    <details id="memory-hint">
+      <summary>Як працює пам’ять?</summary>
+      <p>У спогаді про Сейда Нін дощ легко почути. На скриншоті 2002 року від нього лишилося кілька світлих рисок на тлі неба.</p>
+    </details>
+    <footer>
+      <a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009072.1920x1080.jpg?t=1760029380">Скриншот · Steam ↗</a>
+      · <a href="https://bethesda.net/en-US/news/making-morrowind-20th-anniversary">Bethesda ↗</a>
+      <br>Версію «Як пам’ятаю», рух і звуки пристані створено за допомогою ШІ. Музика з YouTube відтворюється окремо.
+    </footer>
+  </article>
+</main>
+<script src="../viewer.js"></script>
+<script>
+{
+  const music = get('music'), panel = get('panel'), listen = get('listen');
+  let player;
+  function closeMusic() {
+    player?.destroy();
+    player = null;
+    panel.hidden = true;
+    listen.textContent = '♫ Додати музику · Elusive One';
+  }
+  document.querySelector('nav').addEventListener('click', () => {
+    music.hidden = film.hidden;
+    if (film.hidden) closeMusic();
+  });
+  film.addEventListener('pause', () => player?.pauseVideo?.());
+  film.addEventListener('play', () => player?.playVideo?.());
+  film.addEventListener('volumechange', () => {
+    if (film.muted) player?.mute?.();
+    else player?.unMute?.();
+  });
+  function loadMusic() {
+    if (panel.hidden || player) return;
+    player = new YT.Player('player', {
+      host:'https://www.youtube-nocookie.com', videoId:'4fzyySYnJEs',
+      width:'100%', height:'100%', playerVars:{playsinline:1, origin:location.origin},
+      events:{onReady:({target}) => {
+        target.setVolume(18);
+        if (film.muted) target.mute();
+        if (!film.paused) target.playVideo();
+      }}
+    });
+  }
+  listen.onclick = event => {
+    if (location.protocol === 'file:') return;
+    event.preventDefault();
+    if (!panel.hidden) return closeMusic();
+    panel.hidden = false;
+    listen.textContent = 'Вимкнути музику';
+    if (window.YT?.Player) return loadMusic();
+    window.onYouTubeIframeAPIReady = loadMusic;
+    if (!get('yt')) {
+      const tag = document.createElement('script');
+      tag.id = 'yt';
+      tag.src = 'https://www.youtube.com/iframe_api';
+      tag.onerror = () => tag.remove();
+      document.head.append(tag);
+    }
+  };
+}
+</script>
+</body>
+</html>

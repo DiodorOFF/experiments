@@ -1,0 +1,61 @@
+* { box-sizing:border-box }
+body {
+  margin:0; background:#191c1c; color:#f3efe4; font:16px/1.55 system-ui,sans-serif;
+  min-height:100svh; display:grid; place-items:center; color-scheme:dark;
+}
+main {
+  width:min(92vw, 1760px, calc(111vh + 415px));
+  margin:5vh auto; display:grid; align-items:center; gap:clamp(30px,4vw,84px);
+  grid-template-columns:minmax(0,1fr) clamp(290px,26vw,390px);
+}
+figure { margin:0; position:relative; background:#111; box-shadow:0 14px 50px #0005 }
+video,figure img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain }
+figure:fullscreen { background:#080909 }
+header { color:#e4c297; display:flex; gap:1em; align-items:center; font-size:13px; font-weight:600; letter-spacing:.16em; text-transform:uppercase }
+header svg { width:65px; height:40px }
+h1 { font:normal clamp(40px,3.95vw,62px)/1.01 Georgia,serif; letter-spacing:-.04em; margin:.39em 0 .45em }
+h2 { font:normal 1.5rem Georgia,serif; margin:1em 0 .5em; color:#e4c297 }
+p { color:#c6c7bf; margin:0 0 .8em; max-width:39ch; text-wrap:pretty }
+button,a { color:inherit; font:inherit; cursor:pointer; touch-action:manipulation }
+button { background:none; border:0; padding:0; min-height:44px }
+button:focus-visible,a:focus-visible { outline:2px solid #e4c297; outline-offset:3px }
+nav { border-radius:7px; padding:4px; background:#101313; display:flex }
+nav button { flex:1; font-size:clamp(13px,3.65vw,15px); border-radius:4px; color:#c9cac3 }
+nav button[aria-pressed=true] { background:#e8caa2; color:#201e1c; font-weight:600 }
+footer { color:#aeb1ae; font-size:14px; border-top:1px solid #ffffff24; padding-top:1.2em; margin-top:1.6em }
+a { text-underline-offset:4px }
+a:hover,button:hover { color:#fff }
+.tools { display:flex; flex-wrap:wrap; gap:clamp(8px,1vw,14px); margin-top:10px; font-size:14px }
+.tools button,.tools a { align-items:center; display:flex; gap:8px; text-decoration:none }
+[hidden] { display:none!important }
+.tools svg { width:17px; height:17px }
+#expand { margin-left:auto }
+#pauseIcon { display:none }
+.playing #pauseIcon { display:block }
+.playing #playIcon { display:none }
+@media(max-width:900px) and (orientation:portrait), (max-width:760px) {
+  main { grid-template-columns:1fr; width:min(100%,700px); margin:0 auto; gap:24px }
+  article { padding:0 5vw 28px }
+  header { font-size:12px }
+  .tools { gap:.7em; font-size:13px }
+  header svg { width:51px; height:30px }
+  h1 { font-size:clamp(32px,8vw,52px); margin:.3em 0 }
+  p { max-width:none; margin-bottom:1em; font-size:15px }
+  footer { margin-top:1em }
+}
+.other-photo {
+  display:grid; grid-template-columns:1fr auto; align-items:center; gap:3px 8px;
+  margin-top:10px; padding:12px 0; border-block:1px solid #ffffff24;
+  color:#e4c297; font:20px/1.2 Georgia,serif; text-decoration:none;
+}
+.other-photo span { color:#c6c7bf; font:13px/1.5 system-ui,sans-serif }
+.other-photo::after { content:"→"; grid-area:1/2/3; font-size:26px }
+.other-photo:hover { color:white }
+.other-games .other-photo + .other-photo { margin-top:0; border-top:0 }
+#color { flex:1.85 }
+header { letter-spacing:.08em }
+h1 { font-size:clamp(2rem,3vw,3rem); text-wrap:balance }
+.place { color:#e4c297; font-weight:600 }
+summary { cursor:pointer; color:#e4c297; font:1.3rem/1.2 Georgia,serif; padding:.5em 0 }
+summary:focus-visible { outline:2px solid currentColor }
+#memory-hint img { width:100%; display:block; margin:0 0 1em }

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191c1c">
+<title>Need for Speed III: Hot Pursuit · Hometown</title>
+<link rel="stylesheet" href="../viewer.css">
+</head>
+<body>
+<main>
+  <figure id="stage" style="aspect-ratio:16/9" aria-label="Hometown">
+    <video id="film" hidden playsinline preload="none" src="scene.mp4?v=4-cut" aria-label="Срібна Lamborghini Diablo SV наздоганяє червоне авто, над полем летить біплан. Відео зі звуком"></video>
+    <img id="colorPhoto" hidden src="memory.webp" alt="Як пам’ятаю. Срібна Lamborghini Diablo SV наздоганяє червоне авто, над полем летить біплан">
+    <img id="photo" src="game.webp" alt="Кадр із гри. Срібна Lamborghini Diablo SV наздоганяє червоне авто, над полем летить біплан">
+  </figure>
+  <article>
+    <header><a href="https://en.wikipedia.org/wiki/Need_for_Speed_III:_Hot_Pursuit">PC · 23 вересня 1998</a></header>
+    <h1>Need for Speed III: Hot Pursuit</h1>
+    <p><span class="place">Hometown</span> · На секундомірі 5,54 секунди, на спідометрі вже 114 км/год. Срібна Diablo ще тільки наздоганяє червоне купе, а над дротами в поворот заходить біплан.</p>
+    <nav aria-label="Вигляд сцени">
+      <button id="original" aria-pressed="true">Гра</button>
+      <button id="color" aria-pressed="false">Як пам’ятаю</button>
+      <button id="animation" aria-pressed="false">Відео</button>
+    </nav>
+    <div class="tools">
+      <button id="play" hidden>
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path id="playIcon" d="M3 1l11 7L3 15Z"/>
+          <path id="pauseIcon" d="M3 2h3v12H3zm7 0h3v12h-3z"/>
+        </svg>
+        <span>Відтворити</span>
+      </button>
+      <button id="sound" hidden>Вимкнути звук</button>
+      <a href="scene.mp4?v=4-cut" download="hometown.mp4" id="save">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>
+        MP4
+      </a>
+      <button id="expand" aria-label="На весь екран" title="На весь екран">
+        <svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M7 2H2v5m9-5h5v5M2 11v5h5m4 0h5v-5"/></svg>
+      </button>
+    </div>
+    <div class="other-games" role="navigation" aria-label="Інші ігри">
+      <a class="other-photo" href="../porsche/index.html"><span>2000 · Auvergne</span>NFS: Porsche Unleashed</a>
+      <a class="other-photo" href="../morrowind/index.html"><span>2002 · Сейда Нін</span>Morrowind</a>
+    </div>
+    <h2>Третє крило</h2>
+    <p>Два крила в цьому кадрі належать літакові. Третє, низьке й широке, тягнеться над кормою Lamborghini. На <a href="https://www.lamborghini.com/ko-en/%EB%89%B4%EC%8A%A4/lamborghini-diablos-30th-anniversary-with-cesare-cremonini">Diablo SV</a>, яку представили в Женеві 1995 року, кут нахилу антикрила можна було змінювати.</p>
+    <details id="memory-hint">
+      <summary>Як працює пам’ять?</summary>
+      <p>У спогаді біплан ледь не зачіпає дах. На стоп-кадрі він умістився б у дзеркалі заднього огляду кілька разів.</p>
+    </details>
+    <footer>
+      <a href="https://youtu.be/IrOt1o4FMVc?t=164">Запис гри · Dosgamert ↗</a>
+      <br>Версію «Як пам’ятаю», рух і звук створено за допомогою ШІ.
+    </footer>
+  </article>
+</main>
+<script src="../viewer.js"></script>
+</body>
+</html>
